@@ -1,0 +1,23 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Build results
+bin/
+obj/
+out/
+
+# Entity Framework
+*.db-journal
+
+# SQLite database (optional to ignore if auto-generated)
+*.db
+
+# Logs
+*.log
+
+# OS files
+*.swp
+*.DS_Store
+Thumbs.db
